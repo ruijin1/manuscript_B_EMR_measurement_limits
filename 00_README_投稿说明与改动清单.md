@@ -35,7 +35,7 @@
 ## 三、目录结构（v1.6，按 BMC MRM 指南重排）
 
 ```
-论文B_方法学_EMR测量限度_20261207/
+manuscript_B_EMR_measurement_limits/
 ├── 00_README_投稿说明与改动清单.md      ← 本文件
 ├── 01_Manuscript/
 │   ├── Manuscript_B_EMR_measurement_limits_v1.6.docx   ← 投稿用
