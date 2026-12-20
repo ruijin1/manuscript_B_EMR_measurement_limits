@@ -66,7 +66,7 @@ Because a prevalence cannot be interpreted without a denominator, the same const
 
 Birth weight was taken from `chartevents` itemid 3723 (Birth Weight), which is charted in kilograms, restricted to 0.3–7.0 kg and converted to grams, and aggregated to the infant as the lowest recorded value. Itemid 3580 (Present Weight) was not used: it tracks current rather than birth weight, and including it would have mixed a postnatal measurement into the outcome. Recording completeness was computed separately for infants of diabetic mothers and for all other neonates, and the difference expressed in percentage points (Δp).
 
-The effect of maternal diabetes on birth weight was estimated four ways: complete case, unadjusted; complete case, adjusted for gestational-age band, sex and calendar year; multiple imputation with chained equations (M = 20, Rubin's rules) on the full 7,992 admissions [13]; and inverse-probability weighting for being a complete case, with the weights applied to the complete-case sample [14]. Gestational-age bands were derived from ICD-9 765.2x and 765.0x. The charted free-text gestational-age field was not used as a continuous variable because it mixes gestational age with postmenstrual-age text.
+The effect of maternal diabetes on birth weight was estimated four ways: complete case, unadjusted; complete case, adjusted for gestational-age band, sex and calendar year; multiple imputation with chained equations (M = 20, Rubin's rules) on the full 7,992 admissions [13]; and inverse-probability weighting for being a complete case, with weights estimated on all 7,992 admissions and applied to the complete-case sample (n = 4,948) [14]. Gestational-age bands were derived from ICD-9 765.2x and 765.0x. The charted free-text gestational-age field was not used as a continuous variable because it mixes gestational age with postmenstrual-age text.
 
 Confidence intervals for the four estimators are analytic. The excess of the complete-case over the corrected estimate is not: both are computed from the same admissions and are strongly correlated, so combining their standard errors would misstate the uncertainty of their difference. That excess was therefore given a paired bootstrap over admissions — 2,000 resamples with replacement, with the complete-case and weighted estimates recomputed in every resample and a percentile interval taken from the replicate distribution. The same device was applied to head circumference, so the two outcomes are presented on one footing.
 
@@ -263,7 +263,7 @@ Recording gap Δp = 20.4 percentage points. The 182 infants correspond to 181 di
 | Complete case, unadjusted | +702.1 | 541.3 to 862.8 | 4,948 | 149 exposed against 4,799 |
 | Complete case, adjusted | +491.0 | 371.8 to 610.1 | 4,504 | gestational-age band, sex, year |
 | Multiple imputation (M = 20) | +480.1 | 324.3 to 636.0 | 7,992 | chained equations, Rubin's rules |
-| Inverse-probability weighting | +500.0 | 338.2 to 661.8 | 7,992 | weights for being a complete case |
+| Inverse-probability weighting | +500.0 | 338.2 to 661.8 | 7,992 | weights estimated on all 7,992; applied to complete cases (n = 4,948) |
 
 Complete-case unadjusted exceeds the corrected estimates by 222 g: 31.6% of its own value, 46.2% of the corrected value. Paired bootstrap 95% CI for the excess 147 to 250 g, or 20.6% to 39.1% against the weighted estimate, positive in 2,000 of 2,000 resamples.
 
