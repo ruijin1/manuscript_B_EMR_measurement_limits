@@ -1,5 +1,7 @@
 # Cover letter
 
+**Date:** 22 December 2026
+
 **To:** The Editors, *BMC Medical Research Methodology*
 
 **Manuscript type:** Research article
@@ -10,7 +12,7 @@
 
 Dear Editors,
 
-We submit the above manuscript for consideration as a research article in *BMC Medical Research Methodology*, for the collection *Real-world evidence and data quality in healthcare*. The fit is close: the paper is an empirical study of how the provenance and completeness of routinely collected data change the estimates drawn from them, which is the subject of that collection. The collection asks for evaluation and validation of existing approaches rather than clinical findings; this paper is of that kind — an evaluation of the two defaults of real-world evidence generation, code-based ascertainment and complete-case analysis, with the recording parameters that determine when each fails.
+We submit the above manuscript for consideration as a research article in *BMC Medical Research Methodology*. The fit is close: the paper is an empirical study of how the provenance and completeness of routinely collected data change the estimates drawn from them. It evaluates existing analytic practice rather than reporting clinical findings — an evaluation of the two defaults of real-world evidence generation, code-based ascertainment and complete-case analysis, with the recording parameters that determine when each fails.
 
 **What the paper asks.** Two decisions are made silently in almost every electronic-health-record study of maternal exposures: exposure is identified from diagnosis codes, and effects are estimated in complete cases. Both assume that what is recorded does not depend on the exposure or the outcome. We asked how far that assumption fails, what mechanism is actually required for it to bias an estimate, and how much of an exposure survives each of three measurement layers — codes, clinical text, and mother–infant linkage.
 
@@ -30,7 +32,7 @@ Finally, we asked whether the differential is a property of one charting system.
 
 **Related manuscript.** A companion manuscript from the same project, submitted separately, reports the clinical analysis for which these records were used: opposing maternal metabolic pathways and birth weight in extremely preterm infants. The two papers share the MIMIC-III extract (7,992 neonatal admissions) and the CHNN return, so the overlap is confined to the data source. This paper reports the measurement properties, the ascertainment of each exposure by layer, and the bias analysis; the companion reports the four-group clinical analysis and uses one estimate from this paper as an input. No finding is reported in both, and the derivation and estimator comparison appear only here. Neither paper has been published, and neither is under consideration elsewhere.
 
-**Declarations.** The manuscript is not under consideration elsewhere and has not been published. All authors have read and approved the submission and declare no competing interests. MIMIC-III and MIMIC-IV access was granted under PhysioNet data use agreements. No specific funding. No large language model was used to generate data, analyses or conclusions; language-editing assistance was limited to readability and is disclosed in the manuscript. Seven additional files accompany the submission (Additional file 1, supplementary tables S1–S11; 2, analysis code; 3, console run logs; 4 and 5, supplementary figures; 6, machine-readable result files; 7, data sources), each cited in the manuscript in that order.
+**Declarations.** The manuscript is not under consideration elsewhere and has not been published. All authors have read and approved the submission and declare no competing interests. MIMIC-III and MIMIC-IV access was granted under PhysioNet data use agreements. No specific funding. No large language model was used to generate data, analyses or conclusions; language-editing assistance was limited to readability and is disclosed in the manuscript. Seven additional files accompany the submission (Additional file 1, supplementary tables S1–S12; 2, analysis code; 3, console run logs; 4 and 5, supplementary figures; 6, machine-readable result files; 7, data sources), each cited in the manuscript in that order.
 
 Yours sincerely,
 

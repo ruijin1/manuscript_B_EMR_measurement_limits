@@ -586,3 +586,19 @@ Table 4 原题 18 词（含 "and what this database returns for each"）→ **11
 **副作用检查**：段落空行结构完整（142 处）；Table 1–4 / Figure 1–3 / Table S1–S11 / Additional file 1–7 引用全部仍闭环；摘要数字仍全部能在正文找到；15/15 规格检查通过。
 
 **若还要更短**（例如压到 5,500），下一步只能动 Results 的 "What the corrected estimates do and do not correct" 与 "A closed form" 两节合并——但那是本文方法学价值的落点，我不建议再砍。
+
+---
+
+## 2026-12-22 投稿层面零风险项处理（cover letter 规范 + Zenodo 准备）
+
+**第一档（已落地）**：
+- cover letter S1–S11 → S12（line 33；正文与 Additional file 1 本就是 S1–S12，此前仅 cover letter 写错）；Declarations 合规记录表内 S1–S11 → S12 同步。
+- 移除 collection pitch：官网核查确认 "Real-world evidence and data quality in healthcare" 专辑不在开放征稿列表（疑截稿），删除 cover letter line 13 的 collection 投稿声明，但保留 fit 论证（改写为 "It evaluates existing analytic practice rather than reporting clinical findings..."）。正文不受影响。
+- cover letter 首页加日期行 "Date: 22 December 2026"（md/docx，桌面准源 + D 盘镜像四处同步）。
+- 脚本 `fix_B_coverletter_20261222.py`，dry-run 后执行，四文件桌面/D 盘 md5 一致。
+
+**第二档（Zenodo DOI + software block，准备就绪，待真实 DOI）**：
+- 全投稿包无任何真实 Zenodo DOI，AI 不能代申请、更不能编造 DOI。策略：备好一键填入脚本 `apply_zenodo_doi.py <A_DOI> <B_DOI> [--run]`，拿到两稿真实 DOI 后运行，自动把带 DOI 的 code-availability 句写入 A/B 正文（md/docx）+ 把 B 稿 Declarations 的 "Not applicable here: software block" 改为正式 software-availability 说明，桌面 + D 盘镜像共 12 处同步。
+- 脚本已验证：非法 DOI（xxxxx/TODO）拒绝；合法格式下 12 处锚点全部唯一定位；dry-run 不写文件；**当前未运行，稿件正文无假 DOI**。
+- `HOW_TO_GET_ZENODO_DOI.md` 已更新（2026-12-22）：顶部加脚本用法提示，第四节改为两稿精确追加句 + 脚本说明，已镜像到 D 盘 01-文档。
+- 申请 DOI 需本人登录 Zenodo（GitHub 授权）上传代码 zip，详见该指南。

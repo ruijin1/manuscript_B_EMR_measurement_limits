@@ -96,7 +96,7 @@ Checked against the journal's published guide. Items that needed action:
 | Additional-files list (file name, format, title, description) | absent | section "Additional files" added |
 | Tables cited in sequence | Table 4 cited before Table 3 | the three-quantities table is Table 3, the ascertainment table is Table 4; citation order 1, 2, 3, 4 |
 | Figures cited in sequence | Figure 1 never cited in the text | Figure 1 cited in Methods, section Exposure constructs; order 1, 2, 3 |
-| Supplementary tables cited in sequence | first citations ran 7, 8, 2, 9, 11, 10 | renumbered S1–S11 in citation order; six tables that had no in-text citation now have one |
+| Supplementary tables cited in sequence | first citations ran 7, 8, 2, 9, 11, 10 | renumbered S1–S12 in citation order; six tables that had no in-text citation now have one |
 | Table title 15 words maximum | Table 4 title was 18 words | 11, 11, 11 and 9 words |
 | Figure title 15 words maximum, legend 300 words maximum | title and legend ran together | titles 9 words or fewer, legends 114 words or fewer |
 | Colour and shading not permitted in tables | header row shaded | shading removed |
