@@ -50,7 +50,7 @@ manuscript_B_EMR_measurement_limits/
 │   └── FigS2_Simulation_grid              （源文件；上传件为 Additional file 5）
 │   （600–625 dpi PNG + 矢量 PDF；宽 147.5–170.1 mm）
 ├── 04_Supplementary/                       （= 投稿系统的 Additional files，按编号上传）
-│   ├── Additional_file_1_Tables_S1-S11.xlsx
+│   ├── Additional_file_1_Tables_S1-S12.xlsx
 │   ├── Additional_file_2_analysis_code.zip
 │   ├── Additional_file_3_run_logs.pdf
 │   ├── Additional_file_4_Figure_S1.pdf
