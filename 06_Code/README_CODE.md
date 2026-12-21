@@ -27,3 +27,5 @@ Three scripts are common to both papers and appear in both code sets: `sap_run_m
 MIMIC-III v1.4 and MIMIC-IV v1.0 are available from PhysioNet under data use agreements and cannot be redistributed. The CHNN site-072 return is not publicly available and is available from the corresponding author on reasonable request and subject to local approval.
 
 Variable definitions (item identifiers, DRG band definitions, code lists) are given in the scripts.
+
+- `generalized_form_B_v2.py`: generalised bias identity for skewed and binary outcomes; simulation check (Additional file 1: Table S12).
