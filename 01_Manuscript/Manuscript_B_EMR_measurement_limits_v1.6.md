@@ -92,7 +92,7 @@ To show what the two failures cost in practice, the hypertensive pathway was est
 
 ### Software and ethics
 
-Analyses used Python 3.13 (pandas, numpy, scipy, statsmodels); the simulation is reproduced in full in the analysis code and its console output is archived (Additional files 2 and 3). MIMIC-III is de-identified and distributed under a data use agreement; the institutional ethics committee has confirmed that secondary analysis of de-identified public databases does not require ethical review [reference AF/SW-14/01.0]. The CHNN reference cohort is this centre's own returned site data, de-identified. The Chinese Neonatal Network database was approved by the Ethics Committee of Children's Hospital of Fudan University (CHFU 2018-296), recognised by all participating sites, with a waiver of informed consent; the secondary analysis of the site-072 return was approved by the Ethics Committee of Lianyungang Maternal and Child Health Hospital (approval no. 2026-XM-053).
+Analyses used Python 3.13 (pandas, numpy, scipy, statsmodels); the simulation is reproduced in full in the analysis code and its console output is archived (Additional files 2 and 3). MIMIC-III and MIMIC-IV are de-identified, credential-controlled databases distributed under data use agreements; access was granted after PhysioNet credentialing (record jin449378708; agreements accepted 31 March 2020). The CHNN reference cohort is this centre's own returned site data, de-identified. The Chinese Neonatal Network database was approved by the Ethics Committee of Children's Hospital of Fudan University (CHFU 2018-296), recognised by all participating sites, with a waiver of informed consent; the secondary analysis of the site-072 return was approved by the Ethics Committee of Lianyungang Maternal and Child Health Hospital (approval no. 2026-XM-053).
 
 ## Results
 
@@ -210,7 +210,7 @@ In a large neonatal database, the exposure that diagnosis codes could not see wa
 
 ## Declarations
 
-**Ethics approval and consent to participate.** MIMIC-III and MIMIC-IV are de-identified databases distributed under data use agreements; the Medical Ethics Committee of Lianyungang Maternal and Child Health Hospital has confirmed that secondary analysis of anonymised public data does not require ethical review (reference AF/SW-14/01.0, 23 September 2026). Access to both was granted after PhysioNet credentialing (record jin449378708; agreements accepted 31 March 2020). The CHNN reference cohort is this centre's returned site-072 data, de-identified. The network database was approved by the Ethics Committee of Children's Hospital of Fudan University (CHFU 2018-296) and the secondary analysis of the site-072 return by the Ethics Committee of Lianyungang Maternal and Child Health Hospital (approval no. 2026-XM-053), both with a waiver of informed consent.
+**Ethics approval and consent to participate.** MIMIC-III and MIMIC-IV are de-identified, credential-controlled databases distributed under data use agreements; access was granted after completion of the PhysioNet credentialing process (record jin449378708; agreements accepted 31 March 2020). The CHNN reference cohort is this centre's returned site-072 data, de-identified. The network database was approved by the Ethics Committee of Children's Hospital of Fudan University (CHFU 2018-296) and the secondary analysis of the site-072 return by the Ethics Committee of Lianyungang Maternal and Child Health Hospital (approval no. 2026-XM-053), both with a waiver of informed consent.
 
 **Consent for publication.** Not applicable.
 

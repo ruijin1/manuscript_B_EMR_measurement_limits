@@ -6,7 +6,7 @@
 
 ## 1. Declarations (as they appear in the manuscript)
 
-**Ethics approval and consent to participate.** MIMIC-III and MIMIC-IV are de-identified databases distributed under data use agreements; the Medical Ethics Committee of Lianyungang Maternal and Child Health Hospital has confirmed that secondary analysis of anonymised public data does not require ethical review (reference AF/SW-14/01.0, 23 September 2026). Access to both was granted after PhysioNet credentialing (record jin449378708; agreements accepted 31 March 2020). The Chinese Neonatal Network database was approved by the Ethics Committee of Children's Hospital of Fudan University (CHFU 2018-296), recognised by all participating sites, with a waiver of informed consent; the secondary analysis of this centre's de-identified site-072 return was approved by the Ethics Committee of Lianyungang Maternal and Child Health Hospital (approval no. 2026-XM-053).
+**Ethics approval and consent to participate.** MIMIC-III and MIMIC-IV are de-identified, credential-controlled databases distributed under data use agreements; access was granted after completion of the PhysioNet credentialing process (record jin449378708; agreements accepted 31 March 2020). The Chinese Neonatal Network database was approved by the Ethics Committee of Children's Hospital of Fudan University (CHFU 2018-296), recognised by all participating sites, with a waiver of informed consent; the secondary analysis of this centre's de-identified site-072 return was approved by the Ethics Committee of Lianyungang Maternal and Child Health Hospital (approval no. 2026-XM-053).
 
 **Consent for publication.** Not applicable.
 
@@ -22,9 +22,9 @@
 
 **Use of artificial intelligence.** No large language model was used to generate the data, the analyses or the conclusions. Language-editing assistance was limited to readability.
 
-> ✅ 伦理信息已齐：MIMIC 豁免 `AF/SW-14/01.0`；CHNN 库 `CHFU 2018-296`；本院二次分析 `2026-XM-053`。
+> ✅ 伦理信息已齐：MIMIC-III/IV 依 PhysioNet DUA（公开去标识数据，不另附豁免件）；CHNN 库 `CHFU 2018-296`；本院二次分析 `2026-XM-053`。
 
-MIMIC 豁免件 `AF/SW-14/01.0` 的引用取自该件**逐字内容**（"research utilizing anonymized public data generally meets the criteria for exemption from ethical review"），出具日期 2026-09-23；但该件标题属另一篇稿件，投稿时按 `投稿包.../06_Ethics_documents/阅读说明.md` 路线 A 或 B 处理。
+按路线 A：B 稿不引用 MIMIC 豁免件（该盖章件题名属另一篇稿件），MIMIC 部分只写 PhysioNet DUA + 去标识公开数据，与 A 稿写法一致。原豁免件及说明仅留作内部参考，不随 B 稿投稿。
 
 ---
 

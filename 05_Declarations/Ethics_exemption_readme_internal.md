@@ -1,4 +1,4 @@
-> **B 稿适用说明（2026-12-21 补）**：本文原为母稿（three-layer triangulation）伦理件说明。B 稿（EMR measurement limits）沿用同一 MIMIC 豁免件 `AF/SW-14/01.0`（编号与出具日期 2026-09-23 已核对正确），但该盖章件的声明标题写的是 N1 稿（BPD 发生率）题名。投稿时须按下方「路线 A」以 **B 稿题名** 换出重盖章，或按「路线 B」作佐证并在 cover letter 说明题名差异。伦理编号与出具日期不得代填，须由伦理委员会真实出具。
+> **B 稿适用说明（2026-12-21 更新）**：本文原为母稿（three-layer triangulation）伦理件说明。**B 稿已按路线 A 处理：正文、Declarations 与 cover letter 均不再引用 MIMIC 豁免件 `AF/SW-14/01.0`**，MIMIC 部分改用与 A 稿一致的 PhysioNet DUA + 去标识公开数据表述。该盖章件题名属 N1 稿（BPD 发生率），原文件仅留内部参考，不随 B 稿投稿。若日后改走路线 B，可再启用下方说明换出 B 稿题名盖章件；编号与出具日期须由伦理委员会真实出具，不得代填。
 
 # 06_Ethics_documents — 先读这个
 

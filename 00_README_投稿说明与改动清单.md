@@ -119,7 +119,7 @@ manuscript_B_EMR_measurement_limits/
 | 「高估 32%」口径含糊 | 明确两个分母：**占完整病例估计的 31.6%**、**高于校正值的 46.2%** |
 | 文本层被当成解决方案 | 明确写「文本层没有自然分母、无链接则无法验证敏感性/特异性，6.8% 只能读作记录率的**下界**」 |
 | 高血压支（14 例）的 −686.6 g | 明确标注为**编码选择性造成**、不可解释为暴露效应；校正后 CI 跨零 → 结论写「不可检验」而非「无效」 |
-| 伦理批号 | 已在正文填妥：CHFU 2018-296 / 2026-XM-053 / AF/SW-14/01.0（题名差异待办见下） |
+| 伦理批号 | 已在正文填妥：CHFU 2018-296 / 2026-XM-053；MIMIC 依 PhysioNet DUA（按路线 A 不另引豁免件） |
 
 ---
 
@@ -150,7 +150,7 @@ manuscript_B_EMR_measurement_limits/
    - ✅ CHNN 登记研究批件：**CHFU 2018-296**（已写入 Methods 与 Declarations）
    - ✅ 本院对 site 072 返还数据二次分析的批号：**2026-XM-053**（来源同上）
 2. **作者贡献确认**（`05_Declarations/CRediT_and_author_confirmation.md`）。
-3. MIMIC 豁免件 `AF/SW-14/01.0`：本包已按该件**实际内容**引用（"secondary analysis of anonymised public data does not require ethical review"），并注明日期 2026-09-23。但该件标题属另一篇稿子，投稿时按 `06_Ethics_documents/阅读说明.md` 的路线 A 或 B 处理。
+3. MIMIC 数据：按路线 A 处理——正文、Declarations 与 cover letter 只写 PhysioNet DUA + 去标识公开数据，**不再引用** MIMIC 豁免件 `AF/SW-14/01.0`（该盖章件题名属另一篇稿子）。原豁免件及说明保留在 `05_Declarations/` 仅供内部参考，不随稿投稿。
 
 ---
 
@@ -175,7 +175,7 @@ manuscript_B_EMR_measurement_limits/
 | 31.6% 高估 | 只在 Results 一句带过，指向 companion | 主体的第一个结果，含机制与网格 |
 | MIMIC ↓ 支 14 例 | 一句「仅作测量结果」 | 独立小节「不可检验的通路」 |
 | MR 层 | 方向支持（↑ 通路） | **完全不出现** |
-| 伦理表述 | 两处批号 + PhysioNet 凭据 | 仅 MIMIC 豁免 + CHNN 参照队列 |
+| 伦理表述 | 两处批号 + PhysioNet 凭据 | 与 A 稿一致：两处批号 + PhysioNet 凭据（不引豁免件） |
 | 结论落点 | 临床：两条通路相反且可抵消 | 方法：报告三个数就能暴露该偏倚 |
 
 两篇**互不引用对方的结果数字**，只在 cover letter 与 Discussion 各一句说明「companion manuscript 另行报告」。
