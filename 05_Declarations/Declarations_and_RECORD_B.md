@@ -105,4 +105,4 @@ Checked against the journal's published guide. Items that needed action:
 | Figures 170 mm maximum | 172.7 and 177.2 mm | 147.5-170.1 mm; 600-625 dpi |
 | Cover letter must name the collection if submitting to one | not named | named (Real-world evidence and data quality in healthcare) |
 
-Not applicable here: the software block in the availability section (project name, archived version DOI, licence). The analysis code is supplied as an additional file rather than as an archived software release; if the editors require the block, the code can be deposited in Zenodo and the DOI added at revision.
+Software availability: the analysis code is archived in a citable, versioned Zenodo release (project "Analysis code for measurement limits of EHR in dual-pathway effect estimation", version 1.0, DOI `10.5281/zenodo.25561170`, licence CC BY 4.0, Python 3.13), corresponding to the code supplied as Additional file 2.
