@@ -28,4 +28,4 @@ MIMIC-III v1.4 and MIMIC-IV v1.0 are available from PhysioNet under data use agr
 
 Variable definitions (item identifiers, DRG band definitions, code lists) are given in the scripts.
 
-- `generalized_form_B_v2.py`: generalised bias identity for skewed and binary outcomes; simulation check (Additional file 1: Table S12).
+- `generalized_form_B_v2.py`: generalised bias identity for skewed and binary outcomes; simulation check (Table S12 in the companion manuscript).
