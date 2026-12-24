@@ -245,6 +245,7 @@ In a large neonatal database, the exposure that diagnosis codes could not see wa
 13. White IR, Royston P, Wood AM. Multiple imputation using chained equations: issues and guidance for practice. Stat Med. 2011;30:377–99.
 14. Seaman SR, White IR. Review of inverse probability weighting for dealing with missing data. Stat Methods Med Res. 2013;22:278–95.
 15. Farmer R, Mathur R, Bhaskaran K, et al. Promises and pitfalls of electronic health record analysis. Diabetologia. 2018;61:1191–8.
+16. Koné S, Bonfoh B, Dao D, Koné I, Fink G. Heckman-type selection models to obtain unbiased estimates with missing measures outcome: theoretical considerations and an application to missing birth weight data. BMC Med Res Methodol. 2019;19:231. doi:10.1186/s12874-019-0840-7
 
 ## Tables
 
